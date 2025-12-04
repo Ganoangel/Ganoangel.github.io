@@ -1,0 +1,416 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Angel's Website</title>
+
+  <!-- Google Font: Alice -->
+  <link href="https://fonts.googleapis.com/css2?family=Alice&display=swap" rel="stylesheet">
+
+  <style>
+    /* If you have Dangwa font file, you can load it here */
+    @font-face {
+      font-family: 'Dangwa';
+      src: url('Dangwa.ttf') format('truetype'); /* Replace with actual file if available */
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Alice', serif;
+      background: #fdfdfd;
+      color: #333;
+    }
+
+    h1, h2 {
+      font-family: 'Dangwa', cursive;
+      letter-spacing: 1px;
+    }
+
+    header {
+      background: lightpink;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+      color: #fff;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+      color: #fff;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+    }
+
+    nav {
+      margin-top: 30px;
+    }
+
+    nav button {
+      margin: 10px;
+      padding: 12px 25px;
+      font-size: 16px;
+      border: none;
+      border-radius: 25px;
+      background: rgba(255,255,255,0.8);
+      color: #333;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-family: 'Alice', serif;
+    }
+
+    nav button:hover {
+      background: #fff;
+      transform: scale(1.05);
+    }
+
+    .section {
+      display: none;
+      padding: 60px 20px;
+      min-height: 100vh;
+      text-align: center;
+    }
+
+    .active {
+      display: block;
+      animation: fadeIn 0.7s;
+    }
+
+    h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #444;
+    }
+
+    p {
+      max-width: 700px;
+      margin: 0 auto 20px;
+      line-height: 1.6;
+      font-size: 18px;
+    }
+
+    /* Family cards */
+    .family-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .family-card {
+      background: rgba(255,255,255,0.9);
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      font-size: 18px;
+    }
+
+    .family-role {
+      color: #d6336c;
+      font-weight: bold;
+    }
+
+    #family {
+      background: linear-gradient(to bottom right, white, lightpink);
+    }
+
+    #hobbies {
+      background: lightblue;
+    }
+
+    #goals {
+      background: gray;
+      color: white;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    footer {
+      background: #222;
+      color: #bbb;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Cover -->
+  <header>
+    <h1>Angel's Website</h1>
+    <p>Welcome to my personal space</p>
+    <nav>
+      <button onclick="showSection('family')">Family</button>
+      <button onclick="showSection('hobbies')">Hobbies & Favorites</button>
+      <button onclick="showSection('goals')">Goals</button>
+    </nav>
+  </header>
+
+  <!-- Family Section -->
+  <div id="family" class="section">
+    <h2>My Family</h2>
+    <div class="family-grid">
+      <div class="family-card">Cruzaldo Gano <br><span class="family-role">Father</span></div>
+      <div class="family-card">Noemie Gano <br><span class="family-role">Mother</span></div>
+      <div class="family-card">Angel Gano <br><span class="family-role">Oldest</span></div>
+      <div class="family-card">Nathalie Gano <br><span class="family-role">Sister</span></div>
+      <div class="family-card">Randall Gano <br><span class="family-role">Brother</span></div>
+      <div class="family-card">Rhineya Gano <br><span class="family-role">Sister</span></div>
+      <div class="family-card">Brielle Gano <br><span class="family-role">Twin Baby Sister</span></div>
+      <div class="family-card">Brienne Gano <br><span class="family-role">Twin Baby Sister</span></div>
+    </div>
+  </div>
+
+  <!-- Hobbies Section -->
+  <div id="hobbies" class="section">
+    <h2>My Hobbies & Favorite Foods</h2>
+    <p><strong>Baking:</strong> I love baking because it allows me to be creative and share sweet treats with my family.</p>
+    <p><strong>Hiking:</strong> Hiking helps me connect with nature and refresh my mind.</p>
+    <p><strong>Beach Trips:</strong> The sound of waves and fresh air make me feel free and relaxed.</p>
+    <p><strong>Favorite Foods:</strong> I enjoy cakes, chocolates, candies, and fresh fruits.</p>
+  </div>
+
+  <!-- Goals Section -->
+  <div id="goals" class="section">
+    <h2>My Goals</h2>
+    <p><strong>Finish my studies:</strong> Education is important because it gives me knowledge and skills for a better future.</p>
+    <p><strong>Travel the world:</strong> Exploring new places and cultures will help me grow and appreciate diversity.</p>
+    <p>These goals inspire me to work hard every day and remind me that dreams can come true with dedication.</p>
+  </div>
+
+  <footer>
+    <p>© 2025 Angel Gano Website</p>
+  </footer>
+
+  <script>
+    function showSection(sectionId) {
+      document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));
+      document.getElementById(sectionId).classList.add('active');
+      document.getElementById(sectionId).scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Angel's Website</title>
+
+  <!-- Google Font: Alice -->
+  <link href="https://fonts.googleapis.com/css2?family=Alice&display=swap" rel="stylesheet">
+
+  <style>
+    @font-face {
+      font-family: 'Dangwa';
+      src: url('Dangwa.ttf') format('truetype'); /* Replace with actual file if available */
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Alice', serif;
+      background: #fdfdfd;
+      color: #333;
+    }
+
+    h1, h2 {
+      font-family: 'Dangwa', cursive;
+      letter-spacing: 1px;
+    }
+
+    header {
+      background: lightpink;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+      color: #fff;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+      color: #fff;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+    }
+
+    nav {
+      margin-top: 30px;
+    }
+
+    nav button {
+      margin: 10px;
+      padding: 12px 25px;
+      font-size: 16px;
+      border: none;
+      border-radius: 25px;
+      background: rgba(255,255,255,0.8);
+      color: #333;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-family: 'Alice', serif;
+    }
+
+    nav button:hover {
+      background: #fff;
+      transform: scale(1.05);
+    }
+
+    .section {
+      display: none;
+      padding: 60px 20px;
+      min-height: 100vh;
+      text-align: center;
+    }
+
+    .active {
+      display: block;
+      animation: fadeIn 0.7s;
+    }
+
+    h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #444;
+    }
+
+    /* Card grid style */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.9);
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      font-size: 18px;
+      text-align: left;
+    }
+
+    .card strong {
+      color: #d6336c;
+    }
+
+    /* Backgrounds */
+    #family {
+      background: linear-gradient(to bottom right, white, lightpink);
+    }
+
+    #hobbies {
+      background: lightblue;
+    }
+
+    #goals {
+      background: gray;
+      color: white;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    footer {
+      background: #222;
+      color: #bbb;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Cover -->
+  <header>
+    <h1>Angel's Website</h1>
+    <p>Welcome to my personal space</p>
+    <nav>
+      <button onclick="showSection('family')">Family</button>
+      <button onclick="showSection('hobbies')">Hobbies & Favorites</button>
+      <button onclick="showSection('goals')">Goals</button>
+    </nav>
+  </header>
+
+  <!-- Family Section -->
+  <div id="family" class="section">
+    <h2>My Family</h2>
+    <div class="card-grid">
+      <div class="card">Cruzaldo Gano <br><strong>Father</strong></div>
+      <div class="card">Noemie Gano <br><strong>Mother</strong></div>
+      <div class="card">Angel Gano <br><strong>Oldest</strong></div>
+      <div class="card">Nathalie Gano <br><strong>Sister</strong></div>
+      <div class="card">Randall Gano <br><strong>Brother</strong></div>
+      <div class="card">Rhineya Gano <br><strong>Sister</strong></div>
+      <div class="card">Brielle Gano <br><strong>Twin Baby Sister</strong></div>
+      <div class="card">Brienne Gano <br><strong>Twin Baby Sister</strong></div>
+    </div>
+  </div>
+
+  <!-- Hobbies Section -->
+  <div id="hobbies" class="section">
+    <h2>My Hobbies & Favorite Foods</h2>
+    <div class="card-grid">
+      <div class="card"><strong>Baking:</strong> I love baking because it allows me to be creative and share sweet treats with my family.</div>
+      <div class="card"><strong>Hiking:</strong> Hiking helps me connect with nature and refresh my mind.</div>
+      <div class="card"><strong>Beach Trips:</strong> The sound of waves and fresh air make me feel free and relaxed.</div>
+      <div class="card"><strong>Favorite Foods:</strong> I enjoy cakes, chocolates, candies, and fresh fruits.</div>
+    </div>
+  </div>
+
+  <!-- Goals Section -->
+  <div id="goals" class="section">
+    <h2>My Goals</h2>
+    <div class="card-grid">
+      <div class="card"><strong>Finish my studies:</strong> Education is important because it gives me knowledge and skills for a better future.</div>
+      <div class="card"><strong>Travel the world:</strong> Exploring new places and cultures will help me grow and appreciate diversity.</div>
+      <div class="card">These goals inspire me to work hard every day and remind me that dreams can come true with dedication.</div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Angel Gano Website</p>
+  </footer>
+
+  <script>
+    function showSection(sectionId) {
+      document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));
+      document.getElementById(sectionId).classList.add('active');
+      document.getElementById(sectionId).scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
+
+

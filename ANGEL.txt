@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Family</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f9f9f9; }
+    header { background: #4CAF50; color: white; padding: 20px; text-align: center; }
+    nav a { margin: 0 15px; color: white; text-decoration: none; font-weight: bold; }
+    section { padding: 40px; max-width: 800px; margin: auto; }
+    h2 { color: #4CAF50; }
+    ul { list-style-type: square; }
+    footer { background: #333; color: white; text-align: center; padding: 15px; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to the Gano Family Website</h1>
+    <nav>
+      <a href="index.html">Family</a>
+      <a href="hobbies.html">Hobbies & Foods</a>
+      <a href="goals.html">Goals</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>My Family</h2>
+    <ul>
+      <li>Cruzaldo Gano</li>
+      <li>Noemie Gano</li>
+      <li>Angel Gano (me)</li>
+      <li>Nathalie Gano</li>
+      <li>Randall Gano</li>
+      <li>Rhineya Gano</li>
+      <li>Brielle Gano (twin)</li>
+      <li>Brienne Gano (twin)</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2025 Gano Family Website</p>
+  </footer>
+</body>
+</html>
